@@ -1,139 +1,248 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <style>
-        body{
-            margin:0;
-            padding:0;
-        }
-        .top1{
-            width:100%;
-           min-height:10vh;
-            background-color:darkblue;
-            color:white;
-            font-size:40px;
-            text-align: center;
-            padding-top:20px;
-        }
-        @media (max-width:600px){
-            .top1{
-            width:100%;
-           min-height:5vh;
-            background-color:darkblue;
-            color:white;
-            font-size:30px;
-            text-align: center;
-            padding-top:10px;
-        }
-        .top2{
-            display:flex;
-            flex-wrap:wrap;
-            
-            
-        }
-        }
-        .top3{
-            margin:5px;
-            padding:15px;
-            background-color:rgba(128, 128, 128,0.2);
-            border:2px solid black;
-        }
-        .top3 img{
-            width:100%;
-            height:190px;
-            border-radius:10px;
-            box-shadow:5px 5px 20px rgba(255, 0, 0,0.5);
-            transition:all 0.3s ease;
-           
-        }
-        .top3 img:hover{
-            transform:translateY(-10px);
-            
-        }
-        .top2{
-            display:flex;
-            flex-wrap:wrap;
-            margin-left:5%;
-            margin-top:1%;
-        }
-        .top3 p{
-            text-align:center;
-            margin-bottom:0px;
-            word-spacing:70px;   
-        }
-        .top3 button{
-            background-color:blue;
-            color:white;
-            font-size:20px;
-            padding:8px;
-            border-radius:15px;
-        }
-       .top3 h4{
-            margin:0px;
-            font-size:20px;
-       }
-        .top3 button:hover{ 
-            background-color:darkblue;
-            
-        }
-    .top3 a{
-        color:white;
-        text-decoration-line: none;
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Part-1 Study Notes</title>
+
+<style>
+*{
+    box-sizing:border-box;
+}
+
+body{
+    margin:0;
+    padding:0;
+    font-family:Arial, sans-serif;
+    background:#f4f4f4;
+}
+
+/* Header */
+.top1{
+    width:100%;
+    background:darkblue;
+    color:white;
+    text-align:center;
+    padding:22px 10px;
+    font-size:35px;
+    font-weight:bold;
+    letter-spacing:1px;
+}
+
+/* Main Container */
+.top2{
+    max-width:1200px;
+    margin:25px auto;
+    padding:0 20px;
+    display:grid;
+    grid-template-columns:repeat(4, 1fr);
+    gap:22px;
+}
+
+/* Cards */
+.top3{
+    background:white;
+    padding:12px;
+    border:1px solid #ddd;
+    border-radius:10px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.12);
+    transition:0.3s ease;
+    text-align:center;
+}
+
+.top3:hover{
+    transform:translateY(-5px);
+    box-shadow:0 7px 18px rgba(0,0,0,0.18);
+}
+
+/* Images */
+.top3 img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+    border-radius:7px;
+    display:block;
+    transition:0.3s ease;
+}
+
+.top3 img:hover{
+    opacity:0.85;
+}
+
+/* Heading */
+.top3 h4{
+    font-size:19px;
+    margin:12px 0;
+    color:#222;
+}
+
+/* Buttons */
+.top3 p{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    margin:12px 0 3px;
+}
+
+.top3 button{
+    background:blue;
+    color:white;
+    border:none;
+    font-size:15px;
+    padding:9px 20px;
+    border-radius:5px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.top3 button:hover{
+    background:darkblue;
+}
+
+.top3 a{
+    color:white;
+    text-decoration:none;
+    display:block;
+}
+
+/* Tablet */
+@media(max-width:900px){
+    .top2{
+        grid-template-columns:repeat(3,1fr);
     }
-    </style>
+}
+
+/* Mobile */
+@media(max-width:600px){
+    .top1{
+        font-size:25px;
+        padding:18px 8px;
+    }
+
+    .top2{
+        grid-template-columns:repeat(2,1fr);
+        gap:12px;
+        margin:15px auto;
+        padding:0 10px;
+    }
+
+    .top3{
+        padding:8px;
+    }
+
+    .top3 img{
+        height:130px;
+    }
+
+    .top3 h4{
+        font-size:15px;
+    }
+
+    .top3 p{
+        gap:5px;
+    }
+
+    .top3 button{
+        font-size:12px;
+        padding:8px 10px;
+    }
+}
+
+/* Very Small Mobile */
+@media(max-width:350px){
+    .top2{
+        grid-template-columns:1fr;
+    }
+
+    .top3 img{
+        height:180px;
+    }
+}
+</style>
 </head>
+
 <body>
-    <div class="top1">
-        Welcome Part-1 Students
+
+<div class="top1">
+    Welcome Part-1 Students
+</div>
+
+<div class="top2">
+
+    <div class="top3">
+        <img src="bcss.png" alt="Study Notes">
+        <h4>Notes 01</h4>
+        <p>
+            <button><a href="c1.pdf" target="_blank">View</a></button>
+            <button><a href="c1.pdf" download>Download</a></button>
+        </p>
     </div>
-    <div class="top2">
-        <div class="top3">
-            <img src="bcss.png">
-            <p><button><a href="c1.pdf"> View </a>  </button> <button>Download</button></p>
-        </div>
-        <div class="top3">
-            <img src="bcss.png">
-            <p><button><a href="c1.pdf"> View </a>  </button> <button>Download</button></p>
-        </div>
-        <div class="top3">
-            <img src="bcss.png">
-            <p><button><a href="c1.pdf"> View </a>  </button> <button>Download</button></p>
-        </div>
-        <div class="top3">
-            <img src="bcss.png">
-            <p><button><a href="c1.pdf"> View </a>  </button> <button>Download</button></p>
-        </div>
-        <div class="top3">
-            <img src="bcss.png">
-            <p><button><a href="c1.pdf"> View </a>  </button> <button>Download</button></p>
-        </div>
-        <div class="top3">
-            <img src="bcss.png">
-            <p><button><a href="c1.pdf"> View </a>  </button> <button>Download</button></p>
-        </div>
-        <div class="top3">
-            <img src="bcss.png">
-            <p><button><a href="c1.pdf"> View </a>  </button> <button>Download</button></p>
-        </div>
-        <div class="top3">
-            <img src="bcss.png">
-            <p><button><a href="c1.pdf"> View </a>  </button> <button>Download</button></p>
-        </div>
-        <div class="top3">
-            <img src="bcss.png">
-            <p><button><a href="c1.pdf"> View </a>  </button> <button>Download</button></p>
-        </div>
-        <div class="top3">
-            <img src="bcss.png">
-            <p><button><a href="c1.pdf"> View </a>  </button> <button>Download</button></p>
-        </div>
-        
-        
-        
-       
+
+    <div class="top3">
+        <img src="bcss.png" alt="Study Notes">
+        <h4>Notes 02</h4>
+        <p>
+            <button><a href="c2.pdf" target="_blank">View</a></button>
+            <button><a href="c2.pdf" download>Download</a></button>
+        </p>
     </div>
+
+    <div class="top3">
+        <img src="bcss.png" alt="Study Notes">
+        <h4>Notes 03</h4>
+        <p>
+            <button><a href="c3.pdf" target="_blank">View</a></button>
+            <button><a href="c3.pdf" download>Download</a></button>
+        </p>
+    </div>
+
+    <div class="top3">
+        <img src="bcss.png" alt="Study Notes">
+        <h4>Notes 04</h4>
+        <p>
+            <button><a href="c4.pdf" target="_blank">View</a></button>
+            <button><a href="c4.pdf" download>Download</a></button>
+        </p>
+    </div>
+
+    <div class="top3">
+        <img src="bcss.png" alt="Study Notes">
+        <h4>Notes 05</h4>
+        <p>
+            <button><a href="c5.pdf" target="_blank">View</a></button>
+            <button><a href="c5.pdf" download>Download</a></button>
+        </p>
+    </div>
+
+    <div class="top3">
+        <img src="bcss.png" alt="Study Notes">
+        <h4>Notes 06</h4>
+        <p>
+            <button><a href="c6.pdf" target="_blank">View</a></button>
+            <button><a href="c6.pdf" download>Download</a></button>
+        </p>
+    </div>
+
+    <div class="top3">
+        <img src="bcss.png" alt="Study Notes">
+        <h4>Notes 07</h4>
+        <p>
+            <button><a href="c7.pdf" target="_blank">View</a></button>
+            <button><a href="c7.pdf" download>Download</a></button>
+        </p>
+    </div>
+
+    <div class="top3">
+        <img src="bcss.png" alt="Study Notes">
+        <h4>Notes 08</h4>
+        <p>
+            <button><a href="c8.pdf" target="_blank">View</a></button>
+            <button><a href="c8.pdf" download>Download</a></button>
+        </p>
+    </div>
+
+</div>
+
 </body>
 </html>
